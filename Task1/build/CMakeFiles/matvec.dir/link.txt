@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -Wl,--dependency-file=CMakeFiles/matvec.dir/link.d CMakeFiles/matvec.dir/matvec.cpp.o -o matvec

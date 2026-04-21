@@ -1,0 +1,3 @@
+/home/stepan/l3par/Task1/build/CMakeFiles/matvec.dir
+/home/stepan/l3par/Task1/build/CMakeFiles/edit_cache.dir
+/home/stepan/l3par/Task1/build/CMakeFiles/rebuild_cache.dir
