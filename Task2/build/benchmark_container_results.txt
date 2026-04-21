@@ -1,0 +1,22 @@
+=== Container Benchmark ===
+
+  (N=200000):
+  insert : 19039 us
+  find   : 1577 us
+  erase  : 7182 us
+  total  : 27798 us
+
+std::map<size_t,double>  (N=200000):
+  insert : 54133 us
+  find   : 18994 us
+  erase  : 31680 us
+  total  : 104807 us
+
+std::unordered_map<size_t,double>  (N=200000):
+  insert : 11464 us
+  find   : 1047 us
+  erase  : 3702 us
+  total  : 16213 us
+
+Вывод: unordered_map имеет O(1) среднее время против O(log N) у map.
+Для контейнера результатов сервера выбираем unordered_map.

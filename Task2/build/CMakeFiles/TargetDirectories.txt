@@ -1,0 +1,6 @@
+/home/stepan/l3par/Task2/build/CMakeFiles/main.dir
+/home/stepan/l3par/Task2/build/CMakeFiles/test_results.dir
+/home/stepan/l3par/Task2/build/CMakeFiles/benchmark_container.dir
+/home/stepan/l3par/Task2/build/CMakeFiles/benchmark_sync.dir
+/home/stepan/l3par/Task2/build/CMakeFiles/edit_cache.dir
+/home/stepan/l3par/Task2/build/CMakeFiles/rebuild_cache.dir

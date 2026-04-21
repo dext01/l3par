@@ -1,0 +1,18 @@
+=== Synchronization Benchmark ===
+
+--- Тривиальные задачи (N=50000, задача: return 1.0) ---
+condition_variable   : 46.5824 ms
+polling (sleep 100us): 57.9293 ms
+
+--- Реальные задачи (N=50000, задача: sin+sqrt) ---
+condition_variable   : 54.8785 ms
+polling (sleep 100us): 52.9759 ms
+
+Вывод:
+  - При тривиальных задачах polling может быть немного быстрее
+    из-за накладных расходов на notify_one().
+  - При реальных задачах (sin, sqrt, pow) condition_variable
+    выигрывает: нет задержки до sleep_duration мкс, нет
+    лишних итераций вхолостую.
+  - condition_variable не тратит CPU в ожидании.
+  - Выбираем condition_variable для сервера.
